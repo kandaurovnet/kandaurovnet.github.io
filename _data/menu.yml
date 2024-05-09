@@ -10,6 +10,10 @@ entries:
             - title: "<a href='https://www.fjfi.cvut.cz/en' target='_blank'>Faculty of Nuclear Sciences and Physical Engineering</a>"
             - title: "<a href='https://fit.cvut.cz/en' target='_blank'>Faculty of Information Technology</a>"
 
+  - title: Projects
+    entries:
+      - title: "<a href='https://apps.apple.com/cz/app/study-manager-school-planner/id1031025580' target='_blank'>Study Manager</a>"
+
   - title: Publications
     post_list:
       limit: 5
