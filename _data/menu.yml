@@ -6,7 +6,7 @@ entries:
     entries:
       - title: "<a href='https://www.skygroup.sky' target='_blank'>Sky</a>"
       - title: "<a href='https://scalar.cc' target='_blank'>Scalar Technologies</a>"
-      - title: Czech Technical University in Prague
+      - title: "<a href='https://www.cvut.cz/en' target='_blank'>Czech Technical University in Prague</a>"
         entries:
             - title: "<a href='https://www.fjfi.cvut.cz/en' target='_blank'>Faculty of Nuclear Sciences and Physical Engineering</a>"
             - title: "<a href='https://fit.cvut.cz/en' target='_blank'>Faculty of Information Technology</a>"
