@@ -3,7 +3,7 @@ author: Artem Kandaurov # name of site's author
 email: artem@kandaurov.net # email of site's author
 url: http://www.kandaurov.net # root address of the site
 baseurl: "" # subpath of the site, e.g. "/blog" (leave it blank "" if you're site shouldn't use a subpath)
-description: "<b>Senior Software Engineer / Quantum Computing Researcher</b> <br> <br> Master's degree in Computer Science. Over 12 years of software development experience. Deep expertise in iOS / iPadOS / watchOS / tvOS / macOS platforms. Experienced tech lead. Quantum computing enthusiast. <br> <br>"
+description: "<b>Technical Lead / Quantum Computing Researcher</b> <br> <br> Master's degree in Computer Science. More than a decade of software engineering experience. Leads iOS, Android, Apple TV, Roku and smart TV platform teams, owning cross-platform architecture, the technical roadmap and playback strategy. Driving AI-first engineering with agentic workflows and spec-driven development. Quantum computing enthusiast. <br> <br>"
 
 permalink: /:slug.html
 
